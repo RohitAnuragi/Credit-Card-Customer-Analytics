@@ -68,8 +68,10 @@ SQL queries were used to perform:
 - Top 10 highest-spending customers.
 
 ## Project Files
-- `Credit_Card_Customer_Analytics.pbix` – Power BI dashboard file.
-- PDF export – Complete dashboard report.
+
+- `Credit_Card_Customer_Analytics.pbix` – Interactive Power BI dashboard file.
+- `Credit_Card_Customer_Analytics.pdf` – Complete dashboard report (PDF export).
+- `Credit_Card_Analytics_Queries.sql` – SQL queries used for data analysis.
 - `Dashboard_Screenshots/` – Dashboard page previews.
 
 ## Conclusion
