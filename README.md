@@ -1,24 +1,24 @@
-Credit Card Customer & Spending Analytics
+# Credit Card Customer & Spending Analytics
 
-1. Project Overview
+## Project Overview
 This project focuses on analyzing credit card customer data to understand customer behavior, spending patterns, card performance, and credit risk distribution.
 
 An interactive 4-page Power BI dashboard was developed to transform raw customer data into meaningful business insights using SQL, Python, and Power BI.
 
-2. Project Objectives
+## Project Objectives
 - Analyze customer demographics and distribution.
 - Understand spending patterns across different credit card types.
 - Identify high, medium, and low-risk customer segments.
 - Analyze spending across different transaction categories.
 - Evaluate customer payment behavior and credit utilization.
 
-3. Tools & Technologies
+## Tools & Technologies
 - **Power BI:** Dashboard development and data visualization.
 - **MySQL:** Data querying and business analysis using SQL.
 - **Python:** Data exploration and statistical analysis.
 - **Pandas, NumPy, Matplotlib, Seaborn:** Data analysis and visualization.
 
-4. Dataset Information
+## Dataset Information
 - Total Records: 50,000
 - Total Columns: Approximately 30
 - Customer demographics
@@ -29,7 +29,7 @@ An interactive 4-page Power BI dashboard was developed to transform raw customer
 
 *Note: The project uses a sample dataset for analytical and learning purposes.*
 
-5. Dashboard Pages
+## Dashboard Pages
 
 ### 1. Executive Overview
 Provides an overall summary of customer spending, card distribution, and risk segmentation.
@@ -43,7 +43,7 @@ Examines credit utilization, payment ratios, and credit scores across different 
 ### 4. Spending Analysis
 Explores spending categories, average monthly spending, transaction frequency, and average transaction value across card types.
 
-6. Key Business Insights
+## Key Business Insights
 
 - Analyzed 50,000 credit card customers.
 - Total monthly spending was approximately ₹369.4 Crore.
@@ -56,7 +56,7 @@ Explores spending categories, average monthly spending, transaction frequency, a
 
 *Risk categories are based on custom analytical rules defined for this project, not official banking risk classifications.*
 
-7. SQL Analysis
+## SQL Analysis
 SQL queries were used to perform:
 - Average spending by card type.
 - Total spending by card type.
@@ -67,11 +67,11 @@ SQL queries were used to perform:
 - Customer risk segmentation using CASE statements.
 - Top 10 highest-spending customers.
 
-8. Project Files
+## Project Files
 - `Credit_Card_Customer_Analytics.pbix` – Power BI dashboard file.
 - PDF export – Complete dashboard report.
 - `Dashboard_Screenshots/` – Dashboard page previews.
 
-9. Conclusion
+## Conclusion
 This project demonstrates the use of SQL, Python, and Power BI to analyze customer data, identify spending trends, understand credit risk patterns, and present insights through an interactive dashboard.
 
